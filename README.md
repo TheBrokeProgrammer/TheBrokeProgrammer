@@ -142,7 +142,7 @@ Most of what I do outside of work lands in the same place: CTFs, DFIR labs and m
 - **Huntress CTF 2026: AI Arena** - rank 79 of 1,602 teams; solved 560 of 561 challenges as "Hams3c"
 - **Trend University CTF 2023** - champion with Team UnitGG, first out of 140 teams
 - **HackForGov 3 NCR** - top 14, team leader of UnitGG Team B
-- **TryHackMe** - top 50 in the Philippines
+- **TryHackMe** - made it into the top 50 in the Philippines
 - **TCM Security courses** - Practical Malware Analysis & Triage, Practical Ethical Hacking, SOC 101
 
 ## Education
